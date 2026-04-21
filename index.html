@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Le Matelot</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+header {
+    background: #0a1f44;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+.tagline {
+    font-weight: bold;
+    color: #007bff;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    background: white;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 25px;
+    background: #d4af37;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.service {
+    background: white;
+    margin: 10px;
+    padding: 20px;
+    width: 200px;
+    border-radius: 10px;
+}
+
+input {
+    padding: 12px;
+    width: 80%;
+    max-width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+footer {
+    background: #0a1f44;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>⚓ Le Matelot</h1>
+    <p class="tagline">Tous vos services en un seul clic</p>
+</header>
+
+<section class="hero">
+    <h2>Livraison rapide à Dakar</h2>
+    <p>Courses, repas, colis… on s’occupe de tout</p>
+    <a class="btn" href="https://wa.me/221776976806">Commander sur WhatsApp</a>
+</section>
+
+<section class="section">
+    <h2>Nos Services</h2>
+    <div class="services">
+
+```
+    <div class="service">
+        <h3>🛒 Courses</h3>
+        <p>Achetez sans vous déplacer</p>
+    </div>
+
+    <div class="service">
+        <h3>🍔 Repas</h3>
+        <p>Commandez vos plats préférés</p>
+    </div>
+
+    <div class="service">
+        <h3>🚚 Livraison</h3>
+        <p>Rapide et fiable</p>
+    </div>
+
+    <div class="service">
+        <h3>💼 Emplois</h3>
+        <p>Opportunités disponibles</p>
+    </div>
+
+</div>
+```
+
+</section>
+
+<section class="section">
+    <h2>🛒 Passer une commande</h2>
+
+```
+<form id="orderForm">
+    <input type="text" id="name" placeholder="Votre nom" required><br>
+    <input type="text" id="order" placeholder="Votre commande" required><br>
+    <input type="text" id="phone" placeholder="Votre numéro" required><br>
+
+    <button class="btn" type="submit">Envoyer la commande</button>
+</form>
+```
+
+</section>
+
+<section class="section">
+    <h2>💼 Recrutement</h2>
+    <p>Nous recherchons des livreurs et partenaires</p>
+    <a class="btn" href="mailto:dieng8761@gmail.com">Postuler</a>
+</section>
+
+<footer>
+    <p>📍 Dakar, Sénégal</p>
+    <p>📞 +221776976806</p>
+    <p>© 2026 Le Matelot</p>
+</footer>
+
+<script>
+document.getElementById("orderForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let order = document.getElementById("order").value;
+    let phone = document.getElementById("phone").value;
+
+    let message = `Nouvelle commande:%0ANom: ${name}%0ACommande: ${order}%0ATéléphone: ${phone}`;
+
+    let whatsappURL = "https://wa.me/221776976806?text=" + message;
+
+    window.open(whatsappURL, "_blank");
+});
+</script>
+
+</body>
+</html>
+
